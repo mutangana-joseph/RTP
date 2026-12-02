@@ -151,7 +151,7 @@ with st.container(border=True):
 
     with col1:
         st.markdown(f"""
-            <div style="background:#DCEBFA; padding:10px;
+            <div style="background:#DCEBFA; padding:10px;margin:10px 0;
             border-radius:10px; color:#174A80;">
                 <small>MONTH</small>
                 <h3 style="margin:5px 0;">{month_name}</h3>
@@ -160,7 +160,7 @@ with st.container(border=True):
 
     with col2:
         st.markdown(f"""
-            <div style="background:#DDF4EC; padding:10px;
+            <div style="background:#DDF4EC; padding:10px; margin:10px 0;
             border-radius:10px; color:#12634F;">
                 <small>DAY</small>
                 <h3 style="margin:5px 0;">{day_name}</h3>
@@ -169,7 +169,7 @@ with st.container(border=True):
 
     with col3:
         st.markdown(f"""
-            <div style="background:#FFF0D9; padding:10px;
+            <div style="background:#FFF0D9; padding:10px;margin:10px 0;
             border-radius:10px; color:#92500C;">
                 <small>HOUR</small>
                 <h3 style="margin:5px 0;">{formatted_hour}</h3>
